@@ -66,7 +66,7 @@
         <PackageName Value="LCL"/>
       </Item1>
     </RequiredPackages>
-    <Units Count="3">
+    <Units Count="4">
       <Unit0>
         <Filename Value="simpleswfconverter.lpr"/>
         <IsPartOfProject Value="True"/>
@@ -82,8 +82,8 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="45"/>
-        <CursorPos X="36" Y="58"/>
+        <TopLine Value="49"/>
+        <CursorPos X="43" Y="58"/>
         <UsageCount Value="33"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -95,8 +95,19 @@
         <CursorPos X="67" Y="65"/>
         <UsageCount Value="12"/>
       </Unit2>
+      <Unit3>
+        <Filename Value="swfcompiler.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="77" Y="5"/>
+        <UsageCount Value="10"/>
+      </Unit3>
     </Units>
-    <JumpHistory HistoryIndex="-1"/>
+    <JumpHistory Count="1">
+      <Position1>
+        <Filename Value="simpleswfconvertercode.pas"/>
+        <Caret Line="58" Column="36" TopLine="45"/>
+      </Position1>
+    </JumpHistory>
   </ProjectOptions>
   <CompilerOptions>
     <Version Value="11"/>

@@ -1,7 +1,7 @@
 unit simpleswfconvertercode;
 
 {
- This sofware was made by Popov Evgeniy Alekseyevich.
+ This software was made by Popov Evgeniy Alekseyevich.
  It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher).
 }
 
@@ -55,7 +55,7 @@ end;
 procedure TMainWindow.window_setup();
 begin
  Application.Title:='Simple SWF converter';
- Self.Caption:='Simple SWF converter 2.0.7';
+ Self.Caption:='Simple SWF converter 2.0.8';
  Self.BorderStyle:=bsDialog;
  Self.Font.Name:=Screen.MenuFont.Name;
  Self.Font.Size:=14;
