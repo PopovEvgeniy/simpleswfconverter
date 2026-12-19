@@ -55,7 +55,7 @@ end;
 procedure TMainWindow.window_setup();
 begin
  Application.Title:='Simple SWF converter';
- Self.Caption:='Simple SWF converter 2.0.8';
+ Self.Caption:='Simple SWF converter 2.0.9';
  Self.BorderStyle:=bsDialog;
  Self.Font.Name:=Screen.MenuFont.Name;
  Self.Font.Size:=14;

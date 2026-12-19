@@ -1,6 +1,6 @@
                                 Simple SWF converter
 
-                                  Version 2.0.8
+                                  Version 2.0.9
 
                          This software was made by Popov Evgeniy Alekseyevich
 
@@ -80,3 +80,4 @@ Version history.
 2.0.7: The project has been changed.
 2.0.7.1: The documentation has been updated.
 2.0.8: The memory usage has been reduced.
+2.0.9: The small changes.

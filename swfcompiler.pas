@@ -2,7 +2,7 @@ unit swfcompiler;
 
 {
  This Adobe Flash compilation unit was made by Popov Evgeniy Alekseyevich.
- It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher.
+ It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher).
 }
 
 {$IFDEF FPC}
@@ -25,7 +25,6 @@ begin
 end;
 
 function compile_flash_movie(const source:string):boolean;
-var size,signature:LongWord;
 var movie:string;
 var success:boolean;
 var projector,swf,target:TFileStream;
@@ -34,8 +33,6 @@ begin
  swf:=nil;
  target:=nil;
  success:=True;
- signature:=$FA123456;
- size:=0;
  movie:=ChangeFileExt(source,'.exe');
  try
   projector:=TFileStream.Create(get_flash_projector(),fmOpenRead or fmShareDenyWrite);
@@ -43,9 +40,8 @@ begin
   target:=TFileStream.Create(movie,fmCreate or fmShareDenyWrite);
   target.CopyFrom(projector,0);
   target.CopyFrom(swf,0);
-  size:=swf.Size;
-  target.WriteDWord(signature);
-  target.WriteDWord(size);
+  target.WriteDWord($FA123456);
+  target.WriteDWord(swf.Size);
  except
   success:=False;
  end;
